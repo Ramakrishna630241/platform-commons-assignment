@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+}
+
+.login-wrapper {
+  min-height: 94.5vh;
+  background: #050816;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.login-card {
+  width: 500px;
+  padding: 40px;
+  border-radius: 24px;
+  background: rgba(18, 24, 45, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 40px rgba(120, 80, 255, 0.25);
+}
+
+.logo-box {
+  width: 80px;
+  height: 80px;
+  margin: auto;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #6d5dfc, #8b5cf6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+}
+
+.login-card h1 {
+  text-align: center;
+  color: white;
+  margin-top: 25px;
+}
+
+.login-card p {
+  text-align: center;
+  color: #9ca3af;
+  margin-bottom: 30px;
+}
+
+.quick-access {
+  background: rgba(40, 40, 80, 0.5);
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 25px;
+}
+
+.quick-access h4 {
+  color: #9ca3af;
+  margin-bottom: 15px;
+}
+
+.roles {
+  display: flex;
+  gap: 15px;
+}
+
+.roles button {
+  flex: 1;
+  height: 50px;
+  border-radius: 12px;
+}
+
+.admin-btn {
+  background: transparent;
+  border: 1px solid #6d5dfc;
+  color: #6d5dfc;
+}
+
+.user-btn {
+  background: transparent;
+  border: 1px solid #fbbf24;
+  color: #fbbf24;
+}
+
+input {
+  width: 100%;
+  height: 55px;
+  padding: 0 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  background: transparent;
+  border: 1px solid #3f4560;
+  color: white;
+}
+
+.login-btn {
+  width: 100%;
+  height: 55px;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  cursor: pointer;
+  box-shadow: 0 0 25px rgba(139, 92, 246, 0.4);
+}

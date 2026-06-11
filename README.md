@@ -1,27 +1,143 @@
-# PlatformCommonsAssignment
+# Platform Commons Assessment
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.17.
+## Overview
 
-## Development server
+Platform Commons is an Angular 17 application that demonstrates Authentication, Role-Based Access Control, Admin Product Management, Orders Management, Analytics Dashboard, Shopping Catalogue, Cart Management, and Checkout functionality.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## Features
 
-## Code scaffolding
+### Authentication & Authorization
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- Login using Admin and User credentials
+- Route Guards
+- Role-Based Access Control (RBAC)
+- Session Persistence
+- Logout Functionality
+
+### Admin Dashboard
+
+- Dashboard Overview
+- Product Management
+- Add Product
+- Edit Product
+- Delete Product
+- Search Products
+- Category Filtering
+- Sorting
+- Pagination
+- Orders Management
+- Analytics Dashboard
+
+### User Storefront
+
+- Product Catalogue
+- Add to Cart
+- Remove from Cart
+- Cart Persistence using LocalStorage
+- Cart Summary
+- Checkout Flow
+
+## Technology Stack
+
+- Angular 17
+- TypeScript
+- RxJS
+- Angular Signals
+- Standalone Components
+- SCSS
+
+## Project Structure
+
+```text
+src/
+├── app/
+│   ├── core/
+│   ├── features/
+│   │   ├── auth/
+│   │   ├── admin/
+│   │   └── shop/
+│   ├── shared/
+│   └── app.routes.ts
+```
+
+## Installation
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the application:
+
+```bash
+ng serve
+```
+
+Application URL:
+
+```text
+http://localhost:4200
+```
 
 ## Build
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+```bash
+ng build
+```
 
-## Running unit tests
+## Demo Credentials
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+### Admin User
 
-## Running end-to-end tests
+Email:
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+[admin1@test.com](mailto:admin1@test.com)
 
-## Further help
+Password:
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+admin123
+
+### Normal User
+
+Email:
+
+[user1@test.com](mailto:user1@test.com)
+
+Password:
+
+user123
+
+## Implemented Features
+
+### Task 1
+
+- Authentication
+- Role-Based Access Control
+- Guards
+- Session Management
+
+### Task 2
+
+- Product CRUD Operations
+- Search
+- Filtering
+- Sorting
+- Pagination
+- Orders Management
+- Analytics Dashboard
+
+### Task 3
+
+- Product Catalogue
+- Shopping Cart
+- Checkout
+- LocalStorage Cart Persistence
+
+## Documentation
+
+Additional project documentation:
+
+- README.md
+- PROMPTS.md
+- PERFORMANCE.md

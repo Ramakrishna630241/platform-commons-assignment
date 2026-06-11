@@ -1,0 +1,41 @@
+<div class="login-wrapper">
+  <div class="login-card">
+    <div class="logo-box">🏪</div>
+
+    <h1>Platform Commons</h1>
+
+    <p>Sign in to your account</p>
+
+    <div class="quick-access">
+      <h4>QUICK ACCESS (DEMO):</h4>
+
+      <div class="roles">
+        <button type="button" class="admin-btn" (click)="fillAdmin()">
+          Admin
+        </button>
+
+        <button type="button" class="user-btn" (click)="fillUser()">
+          User
+        </button>
+      </div>
+    </div>
+
+    <form [formGroup]="form" (ngSubmit)="login()">
+      <input type="email" placeholder="Email address" formControlName="email" />
+
+      <input
+        type="password"
+        placeholder="Password"
+        formControlName="password"
+      />
+
+      <button class="login-btn" type="submit">Sign In</button>
+    </form>
+
+    @if (error) {
+      <p style="color: red; margin-top: 10px">
+        {{ error }}
+      </p>
+    }
+  </div>
+</div>
